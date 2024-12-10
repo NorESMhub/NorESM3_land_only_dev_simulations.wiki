@@ -28,16 +28,21 @@
 ./xmlchange --subgroup case.st_archive JOB_WALLCLOCK_TIME=03:00:00
 ````
 4. **Run case on Betzy**
-````
-5. **Store the history files on NIRD**, in `/datalake/NS9560K/noresm3/cases/`
+
+5. **Store the history files on NIRD**  
+Use the rsync command to move the archive folder. e.g.: 
 rsync -aP --chown=OWNER:GROUP <path/to/noresm/output> <username>@login.nird.sigma2.no:/datalake/NS9560K/noresm3/cases/
 
+6. **Run land diagnostics**
+git clone https://github.com/NorESMhub/xesmf_clm_fates_diagnostic
+cd xesmf_clm_fates_diagnostic/scripts
+ . setup.sh 
+python run_diagnostic_full_from_terminal.py /datalake/NS9560K/noresm3/cases/**case**/lnd/hist/
 
-**6. Run land diagnostics **
-https://github.com/NorESMhub/xesmf_clm_fates_diagnostic
+7. **Put diagnostics output somewhere you can see it**
 
-
-6. Push your case to github by
+8. **Push your case to github** 
+(this is not yet set up for land only simulations)
 * Determine what branch your experiment **case directory** will live on (this is not related to the alphaXX tag you used to create your case). Current supported branches are:
        * noresm25_preindust_coupled
        * noresm25_preindust_amip
