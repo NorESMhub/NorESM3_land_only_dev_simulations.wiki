@@ -1,6 +1,6 @@
 1. Read about current simulations and set ups here: https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues 
 
-2. Checkout the most recent tag 
+2.**Checkout the most recent tag **
 
 ````
 > git clone https://github.com/NorESMhub/NorESM.git <noresm-base>
@@ -9,13 +9,13 @@
 > git checkout noresm2_5_alphaxx
 ````
 
-3. create a new case, e.g 
+3. **Create a new case,** e.g 
 ````
 ./create_newcase --case n1850.FATES-SP.ne30_tn14.alpha08d.20241209 --compset 1850_DATM%QIA_CLM60%FATES-SP_SICE_SOCN_MOSART_SGLC_SWAV --res ne30pg3_tn14 --project nnXXXXk --run-unsupported --mach betzy --compiler intel-oneapi
 
 ````
 
-4. All changes in the env_*.xml files should be done with `./xmlchange`, e.g.
+4. **Changes in the env_*.xml files** should be done with `./xmlchange`, e.g.
 ````
 ./xmlchange NTASKS=1920
 ./xmlchange NTASKS_OCN=256
@@ -28,8 +28,13 @@
 ./xmlchange --subgroup case.run JOB_WALLCLOCK_TIME=48:00:00
 ./xmlchange --subgroup case.st_archive JOB_WALLCLOCK_TIME=03:00:00
 ````
-5. Store the history files on NIRD, in `/datalake/NS9560K/noresm3/cases/`
+**5. Store the history files on NIRD**, in `/datalake/NS9560K/noresm3/cases/`
 rsync -aP --chown=OWNER:GROUP <path/to/noresm/output> <username>@login.nird.sigma2.no:/datalake/NS9560K/noresm3/cases/
+
+
+**6. Run land diagnostics **
+https://github.com/NorESMhub/xesmf_clm_fates_diagnostic
+
 
 6. Push your case to github by
 * Determine what branch your experiment **case directory** will live on (this is not related to the alphaXX tag you used to create your case). Current supported branches are:
