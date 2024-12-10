@@ -1,5 +1,5 @@
 
-1. **Checkout the most recent tag **
+1. **Checkout the most recent tag**
 
 ````
 > git clone https://github.com/NorESMhub/NorESM.git <noresm-base>
