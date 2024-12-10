@@ -40,6 +40,8 @@ cd xesmf_clm_fates_diagnostic/scripts
 python run_diagnostic_full_from_terminal.py /datalake/NS9560K/noresm3/cases/**case**/lnd/hist/
 
 7. **Put diagnostics output somewhere you can see it**
+Set 
+outpath=/datalake/NS9560K/www/diagnostics/noresm/**username/case**
 
 8. **Push your case to github** 
 (this is not yet set up for land only simulations)
