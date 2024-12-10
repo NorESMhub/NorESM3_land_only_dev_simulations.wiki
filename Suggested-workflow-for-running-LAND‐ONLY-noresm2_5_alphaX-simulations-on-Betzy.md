@@ -28,6 +28,9 @@
 ./xmlchange --subgroup case.st_archive JOB_WALLCLOCK_TIME=03:00:00
 ````
 4. **Run case on Betzy**
+./case.setup
+./case.build
+./case.submit
 
 5. **Store the history files on NIRD**  
 Use the rsync command to move the archive folder. e.g.: 
