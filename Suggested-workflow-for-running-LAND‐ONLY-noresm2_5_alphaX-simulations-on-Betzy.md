@@ -27,9 +27,9 @@
 ./xmlchange --subgroup case.run JOB_WALLCLOCK_TIME=48:00:00
 ./xmlchange --subgroup case.st_archive JOB_WALLCLOCK_TIME=03:00:00
 ````
-**4. Run case on Betzy**
+4. **Run case on Betzy**
 ````
-**5. Store the history files on NIRD**, in `/datalake/NS9560K/noresm3/cases/`
+5. **Store the history files on NIRD**, in `/datalake/NS9560K/noresm3/cases/`
 rsync -aP --chown=OWNER:GROUP <path/to/noresm/output> <username>@login.nird.sigma2.no:/datalake/NS9560K/noresm3/cases/
 
 
