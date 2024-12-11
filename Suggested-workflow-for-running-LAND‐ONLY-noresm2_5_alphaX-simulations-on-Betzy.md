@@ -41,13 +41,13 @@ rsync -aP --chown=OWNER:GROUP <path/to/noresm/output> <username>@login.nird.sigm
 git clone https://github.com/NorESMhub/xesmf_clm_fates_diagnostic
 cd xesmf_clm_fates_diagnostic/scripts
  . setup.sh 
-python run_diagnostic_full_from_terminal.py /datalake/NS9560K/noresm3/cases/**case**/lnd/hist/
+python run_diagnostic_full_from_terminal.py /datalake/NS9560K/noresm3/cases/**case**/lnd/hist/ pamfile=fates-sp_pams.json outpath=/datalake/NS9560K/www/diagnostics/noresm/**username/**
 
 7. **Put diagnostics output somewhere you can see it**
-Set 
+Using 
 outpath=/datalake/NS9560K/www/diagnostics/noresm/**username/**
+will make the diagnostics appear at e.g. 
 
-Diagnostics will thus end up on e..g 
 https://ns9560k.web.sigma2.no/datalake/diagnostics/noresm/rosief/
 
 8. **Push your case to github** 
