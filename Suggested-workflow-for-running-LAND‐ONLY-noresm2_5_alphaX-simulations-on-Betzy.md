@@ -33,9 +33,9 @@
 ./case.submit
 
 5. **Store the history files on NIRD**  
-Use the rsync command to move the archive folder. e.g.: 
+Use the rsync command to move the archive folder. (replace 'rosief' with your username of course) e.g.: 
 ````
-rsync -aP --chown=OWNER:GROUP <path_to_output> **rosief**@login.nird.sigma2.no:/datalake/NS9560K/noresm3/cases/
+rsync -aP --chown=OWNER:GROUP <path_to_output> rosief@login.nird.sigma2.no:/datalake/NS9560K/noresm3/cases/
 ````
 Obviously change 'rosief' to your own username... 
 
